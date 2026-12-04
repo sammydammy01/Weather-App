@@ -54,3 +54,4 @@ src/
 ## Notes
 The contact form validates required fields in the browser but does not transmit or store messages. When Open-Meteo cannot be reached, the dashboard displays sample values and a visible notice rather than implying that fallback values are live.
 # Weather-App
+# Weather-App
